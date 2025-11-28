@@ -1,0 +1,30 @@
+# BitoPro 測試配置文件
+
+# API 設定
+api:
+  base_url: https://api.bitopro.com/v3
+  timeout: 10  # API 請求超時時間（秒）
+
+# 網頁設定
+web:
+  fees_page_url: https://www.bitopro.com/ns/fees
+  browser: Chrome
+  implicit_wait: 10  # 元素等待超時時間（秒）
+  page_load_wait: 2  # 頁面載入後額外等待時間（秒）
+
+# VIP 等級範圍
+vip_levels:
+  min: 0
+  max: 6
+
+# Google Sheets 設定
+google_sheets:
+  enabled: true  # 是否啟用 Google Sheets 記錄
+  service_account_file: config/service_account.json
+  spreadsheet_id: "12hmLuYxCRhs2tspv3BP85c7blkMAI0WvEXlpYCOPhlc"  # Spreadsheet ID
+  sheet_name: "Robot 第一題"  # 工作表名稱
+
+# Slack 通知設定
+slack:
+  enabled: true  # 是否啟用 Slack 通知
+  webhook_url: ""  # Slack Webhook URL (需要填入)
